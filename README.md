@@ -1,1 +1,5 @@
 # projects
+
+One page that brings all my projects together: [`index.html`](index.html).
+
+It is a single static file with no build step, no external fonts and no analytics. To publish it, turn on GitHub Pages for this repository (Settings → Pages → Deploy from a branch → `main`, `/ (root)`). To add a project, add an entry to the `PROJECTS` list in the script at the bottom of `index.html`.
