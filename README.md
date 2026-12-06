@@ -1,4 +1,8 @@
-# projects
+# Instruments by Bowo Prasetyo
+
+Open-source software that runs in your browser and keeps your work yours.
+
+Live at <https://bowo-prasetyo.github.io/projects/>.
 
 One page that brings all my projects together: [`index.html`](index.html).
 
