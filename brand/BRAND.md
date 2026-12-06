@@ -57,3 +57,30 @@ Each area of the site has its own colour:
 | Explore and build | `#3d7a4a` | `#8fcf9b` |
 
 Every text colour above passes WCAG AA (4.5:1) on both the paper and card backgrounds of its theme.
+
+## Linking back from an app
+
+Every app links back to this page, so someone who finds one app can find the rest. The link is the same everywhere:
+
+- **Address:** `https://bowo-prasetyo.github.io/projects/`, with no tracking or language parameters (the page is in English only).
+- **Text:** the name, then what the page is. It follows the app's language and never translates the name:
+
+  | Language | Text |
+  |---|---|
+  | English | Instruments, all apps by Bowo Prasetyo |
+  | Indonesian | Instruments, semua aplikasi Bowo Prasetyo |
+  | Japanese | Instruments：Bowo Prasetyo のアプリ一覧 |
+
+  An app in other languages follows the same pattern, such as "Instruments, alle Apps von Bowo Prasetyo". An app shown in one language only uses that language.
+- **Mark:** a small dial before the text, drawn in the text colour so it suits the app's own theme. It is decoration, hidden from screen readers, and the link keeps its name from the text:
+
+  ```html
+  <svg class="instruments-mark" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 12 17 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /><circle cx="12" cy="12" r="2" fill="currentColor" /></svg>
+  ```
+
+  ```css
+  .instruments a { white-space: nowrap; }
+  .instruments-mark { display: inline-block; vertical-align: -0.15em; margin-right: 0.3em; }
+  ```
+
+- **Place:** where the app already credits itself or names its licence, usually the footer, otherwise the About, Help or Settings page. It is quiet: the app's own link style and size, never a banner or a button.
