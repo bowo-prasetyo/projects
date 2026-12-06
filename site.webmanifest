@@ -1,0 +1,15 @@
+{
+  "name": "Instruments by Bowo Prasetyo",
+  "short_name": "Instruments",
+  "description": "Open-source software that runs in your browser and keeps your work yours.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f6f2ea",
+  "theme_color": "#1f3a2e",
+  "icons": [
+    { "src": "favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable" }
+  ]
+}

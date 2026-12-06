@@ -10,7 +10,17 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bowo-prasetyo.github.io/projects/">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3a2e'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23f2c879' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://bowo-prasetyo.github.io/projects/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Instruments by Bowo Prasetyo: software that runs in your browser and keeps your work yours.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <style>
   :root {
     --paper: #f6f2ea;
@@ -18,19 +28,22 @@
     --card: #fffdf9;
     --ink: #1c1b18;
     --ink-2: #57534b;
-    --ink-3: #8a857a;
+    --ink-3: #6f6a60;
     --line: #e3dccd;
-    --accent: #1f3a2e;
-    --gold: #b7862c;
+    /* Brand: enamel green and brass, like an old lab instrument. See brand/BRAND.md. */
+    --enamel: #1f3a2e;
+    --brass: #f2c879;
+    --accent: var(--enamel);
+    --gold: #8f6619;
     --shadow: 0 1px 0 rgba(28,27,24,.04), 0 12px 32px -18px rgba(28,27,24,.28);
     --radius: 18px;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
     --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
     --learn: #2f6b8f;
     --ai: #8a4fb0;
-    --tools: #b4562f;
+    --tools: #a64a26;
     --explore: #3d7a4a;
   }
   [data-theme="dark"] {
@@ -81,7 +94,7 @@
     padding: 22px 0;
   }
   .mark { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; letter-spacing: -.01em; }
-  .mark svg { width: 28px; height: 28px; }
+  .mark svg { width: 32px; height: 32px; flex: none; }
   .wordmark { display: flex; align-items: baseline; gap: 8px; }
   .wordmark .name { font: 500 22px/1 var(--serif); letter-spacing: -.015em; }
   .wordmark .by { font-size: 13px; font-weight: 400; color: var(--ink-3); }
@@ -209,7 +222,7 @@
 <div class="wrap">
   <header class="top">
     <a class="mark" href="#" aria-label="Instruments by Bowo Prasetyo, back to top">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor" style="color:var(--accent)"/><circle cx="16" cy="16" r="6" fill="none" stroke="var(--paper)" stroke-width="3"/></svg>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15.00" fill="#1f3a2e"/><circle cx="32.00" cy="32.00" r="19.00" fill="none" stroke="#f6f2ea" stroke-width="4.00"/><g stroke="#f6f2ea" stroke-width="3.00" stroke-linecap="round"><path d="M32.00 16.50L32.00 21.00"/><path d="M47.50 32.00L43.00 32.00"/><path d="M16.50 32.00L21.00 32.00"/><path d="M32.00 47.50L32.00 43.00"/></g><path d="M41.96 20.13L30.01 30.33L29.43 35.06L33.99 33.67Z" fill="#f2c879" stroke="#f2c879" stroke-width="1.50" stroke-linejoin="round"/><circle cx="32.00" cy="32.00" r="3.60" fill="#f2c879"/><circle cx="32.00" cy="32.00" r="1.30" fill="#1f3a2e"/></svg>
       <span class="wordmark"><span class="name">Instruments</span> <span class="by">by Bowo Prasetyo</span></span>
     </a>
     <nav aria-label="Main">
