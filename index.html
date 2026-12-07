@@ -196,7 +196,12 @@
 
   .empty { text-align: center; color: var(--ink-3); padding: 64px 0; }
 
-  footer { margin-top: 80px; border-top: 1px solid var(--line); padding: 36px 0 56px; color: var(--ink-3); font-size: 14px; }
+  .open { margin-top: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; flex-wrap: wrap;
+    border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); padding: 28px 32px; }
+  .open h2 { font-family: var(--serif); font-weight: 500; font-size: 26px; letter-spacing: -.01em; margin: 0 0 6px; }
+  .open p { margin: 0; color: var(--ink-2); max-width: 40em; }
+  .open .btn { flex: 0 0 auto; }
+  footer { margin-top: 56px; border-top: 1px solid var(--line); padding: 36px 0 56px; color: var(--ink-3); font-size: 14px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
   footer a { color: var(--ink-2); }
 
@@ -213,11 +218,12 @@
   @media (max-width: 420px) {
     .wrap { width: calc(100% - 32px); }
     .grid { grid-template-columns: 1fr; }
+    .open { padding: 22px; }
   }
 </style>
 </head>
 <body>
-<a class="skip" href="#projects">Skip to projects</a>
+<a class="skip" href="#projects">Skip to the apps</a>
 
 <div class="wrap">
   <header class="top">
@@ -239,14 +245,14 @@
 
   <section class="hero">
     <div>
-      <p class="eyebrow">Open-source projects</p>
+      <p class="eyebrow">Open-source browser apps</p>
       <h1>Software that runs <em>in your browser</em> and keeps your work <em>yours</em>.</h1>
       <p class="lede">Science labs you can experiment in, AI that runs on your own machine, and everyday file and text tools. Open a link and start: nothing to install, no account to make.</p>
     </div>
     <ul class="principles">
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
-        <div><strong>Runs on your device</strong><span>The work happens in the browser tab, not on someone else's server.</span></div>
+        <div><strong>Runs on your device</strong><span>The computing happens in your browser. When an app goes online for something, such as a model download, a blockchain API or a shared world, it says so.</span></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
@@ -254,13 +260,13 @@
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
-        <div><strong>Open source</strong><span>Every project is MIT or MPL-2.0 licensed. Read it, fork it, host it.</span></div>
+        <div><strong>Open source</strong><span>Every app is MIT or MPL-2.0 licensed. Read it, fork it, host it.</span></div>
       </li>
     </ul>
   </section>
 
   <div class="stats" aria-label="At a glance">
-    <div class="stat"><b id="count-all">13</b><span>projects, all live</span></div>
+    <div class="stat"><b id="count-all">13</b><span>apps, all live</span></div>
     <div class="stat"><b>4</b><span>areas, from physics to PDFs</span></div>
     <div class="stat"><b>0</b><span>accounts needed</span></div>
     <div class="stat"><b>3</b><span>languages in Quantica &amp; Physica</span></div>
@@ -272,13 +278,21 @@
     <div class="chips" role="group" aria-label="Filter by area" id="chips"></div>
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="q" type="search" placeholder="Search, e.g. pdf or qubit" aria-label="Search projects" autocomplete="off">
+      <input id="q" type="search" placeholder="Search, e.g. pdf or qubit" aria-label="Search apps" autocomplete="off">
     </label>
   </div>
 </div>
 
 <main class="wrap" id="projects"></main>
-<p class="empty wrap" id="empty" hidden>No project matches that search.</p>
+<p class="empty wrap" id="empty" hidden>No app matches that search.</p>
+
+<section class="open wrap" aria-labelledby="h-open">
+  <div>
+    <h2 id="h-open">Built in the open</h2>
+    <p>Free to use, study, improve and share. Ideas and bug reports are welcome on each app's GitHub page, through its Source button. Research and other projects that aren't browser apps are on GitHub too.</p>
+  </div>
+  <a class="btn" href="https://github.com/bowo-prasetyo" rel="me"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> All projects on GitHub</a>
+</section>
 
 <footer>
   <div class="wrap">
@@ -334,7 +348,7 @@ const PROJECTS = [
 
   { name: "Hearth", repo: "web-llm", group: "ai", icon: "flame",
     tag: "Private AI chat that lives in your browser",
-    desc: "Runs open models like Qwen, Llama, Gemma and Phi on your own GPU. No server, no account, works offline, answers questions about your documents.",
+    desc: "Runs open models like Qwen, Llama, Gemma and Phi on your own GPU. Download a model once, then it works offline with no server or account, and answers questions about your documents.",
     meta: ["WebGPU", "WebLLM", "MIT"], keys: "llm chat ai chatbot local offline rag webgpu" },
   { name: "Kovrune", repo: "kovrune", group: "ai", icon: "quote", url: "https://kovrune.pages.dev/",
     tag: "Answers you can check",
