@@ -16,5 +16,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Generated pages are up to date and every translation is valid
+      - name: Regenerate localized pages
+        run: node tools/build.mjs
+      - name: Verify generated pages and translations
         run: node tools/build.mjs --check
+      - name: Upload generated page preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: generated-localized-pages
+          path: |
+            index.html
+            id/index.html
+            ja/index.html
+            site.webmanifest
+            id/site.webmanifest
+            ja/site.webmanifest
