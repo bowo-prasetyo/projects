@@ -104,7 +104,7 @@ for (const [lang, messages] of Object.entries(locales)) {
   for (const p of catalog.projects) {
     const key = "projects." + p.id + ".keys";
     const terms = flat[key];
-    if (typeof terms !== "string" || terms.trim().split(/\\s+/).length < 2) errors.push(lang + ': "' + key + '" needs at least two searchable terms');
+    if (typeof terms !== "string" || terms.trim().split(/\s+/).length < 2) errors.push(lang + ': "' + key + '" needs at least two searchable terms');
     if (lang !== SOURCE && terms === sourceFlat[key]) errors.push(lang + ': "' + key + '" duplicates the English search keywords; add localized synonyms');
   }
 }
