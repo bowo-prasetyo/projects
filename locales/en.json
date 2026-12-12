@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "nativeName": "English",
+    "short": "EN",
+    "ogLocale": "en_US",
+    "path": ""
+  },
+  "title": "Instruments · Bowo Prasetyo",
+  "metaDescription": "Instruments by Bowo Prasetyo: open-source apps that run in your browser: science labs, private AI, file and text tools, a Bitcoin explorer and a 3D building world.",
+  "ogTitle": "Instruments by Bowo Prasetyo",
+  "tagline": "Open-source software that runs in your browser and keeps your work yours.",
+  "ogImageAlt": "Instruments by Bowo Prasetyo: software that runs in your browser and keeps your work yours.",
+  "skip": "Skip to the apps",
+  "homeLabel": "Instruments by Bowo Prasetyo, back to top",
+  "navMain": "Main",
+  "languageMenu": "Language: {language}",
+  "themeToDark": "Switch to dark theme",
+  "themeToLight": "Switch to light theme",
+  "eyebrow": "Open-source browser apps",
+  "heading": "Software that runs <em>in your browser</em> and keeps your work <em>yours</em>.",
+  "lede": "Science labs you can experiment in, AI that runs on your own machine, and everyday file and text tools. Open a link and start: nothing to install, no account to make.",
+  "principleDeviceTitle": "Runs on your device",
+  "principleDeviceText": "The computing happens in your browser. When an app goes online for something, such as a model download, a blockchain API or a shared world, it says so.",
+  "principlePrivateTitle": "Private by design",
+  "principlePrivateText": "No accounts, and the tools for your files never upload them.",
+  "principleOpenTitle": "Open source",
+  "principleOpenText": "Every app is MIT or MPL-2.0 licensed. Read it, fork it, host it.",
+  "statsLabel": "At a glance",
+  "statApps": { "one": "app, live", "other": "apps, all live" },
+  "statAreas": { "one": "area", "other": "areas, from physics to PDFs" },
+  "statAccounts": { "one": "account needed", "other": "accounts needed" },
+  "statLanguages": { "one": "language in Quantica & Physica", "other": "languages in Quantica & Physica" },
+  "filterLabel": "Filter by area",
+  "filterAll": "All",
+  "searchLabel": "Search apps",
+  "searchPlaceholder": "Search, e.g. pdf or qubit",
+  "empty": "No app matches that search.",
+  "openApp": "Open app",
+  "source": "Source",
+  "sourceLabel": "Source code of {name} on GitHub",
+  "openTitle": "Built in the open",
+  "openText": "Free to use, study, improve and share. Ideas and bug reports are welcome on each app's GitHub page, through its Source button. Research and other projects that aren't browser apps are on GitHub too.",
+  "openButton": "All projects on GitHub",
+  "footer": "Instruments by <link>Bowo Prasetyo</link>. This page uses no cookies, fonts from elsewhere, or analytics.",
+  "footerSource": "Source of this page",
+  "groups": {
+    "learn": {
+      "nav": "Learn",
+      "name": "Learn science",
+      "blurb": "Interactive labs on one idea: predict what will happen, run the experiment, then see the explanation."
+    },
+    "ai": {
+      "nav": "AI",
+      "name": "AI on your machine",
+      "blurb": "Language models, research and machine learning that run locally, with results you can inspect and check."
+    },
+    "tools": {
+      "nav": "Tools",
+      "name": "Private everyday tools",
+      "blurb": "Edit documents, text and files without uploading them. They work offline, too."
+    },
+    "explore": {
+      "nav": "Explore",
+      "name": "Explore and build",
+      "blurb": "A Bitcoin explorer that verifies instead of trusting, and a 3D world to build in with friends."
+    }
+  },
+  "projects": {
+    "quantica": {
+      "tag": "Explore the quantum world through experiments",
+      "desc": "Predict, run and explain: from the photoelectric effect and the double slit to tunnelling, spin and the Bell test. In English, Bahasa Indonesia and Japanese.",
+      "keys": "quantum physics schrodinger double slit bell entanglement spin education"
+    },
+    "physica": {
+      "tag": "Space, time and motion, hands-on",
+      "desc": "An interactive physics laboratory for motion, relativity, gravity and cosmology. Predict first, then run the experiment to see the evidence.",
+      "keys": "physics relativity gravity cosmology orbit mechanics education"
+    },
+    "glass-qubit": {
+      "tag": "A quantum computer you can see through",
+      "desc": "Learn how a quantum computer works by doing it. Apply gates to one, two and three qubits and watch every effect at once, with guided lessons.",
+      "keys": "quantum computing qubit gates circuits bloch superposition"
+    },
+    "hearth": {
+      "tag": "Private AI chat that lives in your browser",
+      "desc": "Runs open models like Qwen, Llama, Gemma and Phi on your own GPU. Download a model once, then it works offline with no server or account, and answers questions about your documents.",
+      "keys": "llm chat ai chatbot local offline rag webgpu"
+    },
+    "kovrune": {
+      "tag": "Answers you can check",
+      "desc": "A local-first research app. Ask about your own documents, and optionally Wikipedia and papers. Every answer quotes its sources, and each quote is verified.",
+      "keys": "research rag citations pdf wikipedia llm documents"
+    },
+    "equvolve": {
+      "tag": "Watch equations evolve",
+      "desc": "Turn a formula or a CSV into a readable equation with genetic programming, live in your browser. Symbolic regression you can follow step by step.",
+      "keys": "genetic programming symbolic regression curve fitting machine learning csv"
+    },
+    "tenbin": {
+      "tag": "Explainable Japanese review sentiment",
+      "desc": "A rule-based analyzer for Japanese reviews that shows why it decided: aspect-level scores and a user dictionary, all in the browser.",
+      "keys": "japanese nlp sentiment reviews 日本語 感情分析"
+    },
+    "unsaid": {
+      "tag": "Everyday tools for what you type",
+      "desc": "Format JSON; convert CSV, YAML and XML; count words; convert units and time zones; check contrast; hash text. Chain tools into shareable workflows.",
+      "keys": "json csv yaml xml converter password hash contrast units text developer"
+    },
+    "unsent": {
+      "tag": "File tools that never upload",
+      "desc": "Merge PDFs; convert images, Excel, CSV and JSON; zip, rename or hash files. In batches, with reusable workflows, all on your device.",
+      "keys": "pdf merge image convert excel xlsx zip batch files"
+    },
+    "intact": {
+      "tag": "A private .docx editor",
+      "desc": "Fix a Word document in your browser and keep the rest intact: no upload, no account, and nothing you didn't touch changes.",
+      "keys": "docx word document editor track changes"
+    },
+    "plumb": {
+      "tag": "Edit the text files on your computer",
+      "desc": "A zero-install editor for local text and Markdown files. Works offline with no server, so your text never leaves your machine. Best in Chrome and Edge.",
+      "keys": "text editor markdown code offline pwa"
+    },
+    "assay": {
+      "tag": "A Bitcoin explorer that checks before it shows",
+      "desc": "Your browser verifies proof of work, Merkle proofs, difficulty and chainwork itself instead of trusting the API. Don't trust, verify.",
+      "keys": "bitcoin blockchain explorer merkle proof of work mempool crypto"
+    },
+    "forkbuild": {
+      "tag": "Remix anything. Own your work.",
+      "desc": "Build in 3D right in your browser. Snap bricks into houses, bridges and whole villages, remix what others made, then walk through it with friends.",
+      "keys": "3d build game world multiplayer bricks webgl"
+    }
+  }
+}

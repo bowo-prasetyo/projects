@@ -62,7 +62,15 @@ Every text colour above passes WCAG AA (4.5:1) on both the paper and card backgr
 
 Every app links back to this page, so someone who finds one app can find the rest. The link is the same everywhere:
 
-- **Address:** `https://bowo-prasetyo.github.io/projects/`, with no tracking or language parameters (the page is in English only).
+- **Address:** the page in the app's language, with no tracking or query parameters:
+
+  | App language | Address |
+  |---|---|
+  | Indonesian | `https://bowo-prasetyo.github.io/projects/id/` |
+  | Japanese | `https://bowo-prasetyo.github.io/projects/ja/` |
+  | English, or any language the page isn't in yet | `https://bowo-prasetyo.github.io/projects/` |
+
+  An app that switches language at runtime switches the link too.
 - **Text:** the name, then what the page is. It follows the app's language and never translates the name:
 
   | Language | Text |
@@ -84,3 +92,13 @@ Every app links back to this page, so someone who finds one app can find the res
   ```
 
 - **Place:** where the app already credits itself or names its licence, usually the footer, otherwise the About, Help or Settings page. It is quiet: the app's own link style and size, never a banner or a button.
+
+## In other languages
+
+The page is in English, Indonesian and Japanese (see the [README](../README.md#languages)).
+
+- **Never translated:** the name *Instruments*, the app names (Tenbin keeps its 天秤), licences, tech tags and "GitHub". The header lockup *Instruments by Bowo Prasetyo* stays in English, as in the logo; in running text the byline is translated ("Instruments karya Bowo Prasetyo", "Instruments 制作：Bowo Prasetyo").
+- **Emphasis:** the italic enamel-green phrases of the headline. Japanese has no italic, so there the same phrases are only coloured, and each stays on one line.
+- **Type:** Latin text keeps Charter and the system sans in every language. Japanese falls through to Hiragino Mincho, Yu Mincho or Noto Serif JP for headings, and to Hiragino Sans, Yu Gothic or Noto Sans JP for text. Japanese headings have no negative tracking.
+- **Voice:** Indonesian uses *Anda* and "browser" rather than "peramban", as most Indonesian software does. Japanese uses polite です／ます in sentences and plain noun phrases in headings.
+- **Preview images:** each language has its own `og-image.png`, drawn by `tools/og.mjs`.
