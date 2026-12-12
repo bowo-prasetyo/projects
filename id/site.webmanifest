@@ -1,0 +1,30 @@
+{
+  "name": "Instruments by Bowo Prasetyo",
+  "short_name": "Instruments",
+  "description": "Perangkat lunak sumber terbuka yang berjalan di browser Anda, dan karya Anda tetap milik Anda.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f6f2ea",
+  "theme_color": "#1f3a2e",
+  "icons": [
+    {
+      "src": "../favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "../icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "../icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}

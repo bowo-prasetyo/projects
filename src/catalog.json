@@ -1,0 +1,207 @@
+{
+  "$comment": "Language-neutral data. Translatable text for each group and project lives in locales/<lang>.json under the same id. Names, tech tags and licences are never translated.",
+  "site": "https://bowo-prasetyo.github.io/projects/",
+  "github": "https://github.com/bowo-prasetyo/",
+  "locales": [
+    "en",
+    "id",
+    "ja"
+  ],
+  "labLanguages": 3,
+  "groups": [
+    {
+      "id": "learn",
+      "color": "--learn"
+    },
+    {
+      "id": "ai",
+      "color": "--ai"
+    },
+    {
+      "id": "tools",
+      "color": "--tools"
+    },
+    {
+      "id": "explore",
+      "color": "--explore"
+    }
+  ],
+  "projects": [
+    {
+      "id": "quantica",
+      "name": "Quantica",
+      "repo": "quantum-mechanics",
+      "group": "learn",
+      "icon": "atom",
+      "meta": [
+        "Vue",
+        "TypeScript",
+        "MIT"
+      ]
+    },
+    {
+      "id": "physica",
+      "name": "Physica",
+      "repo": "physics-lab",
+      "group": "learn",
+      "icon": "orbit",
+      "meta": [
+        "Vue",
+        "Three.js",
+        "MIT"
+      ]
+    },
+    {
+      "id": "glass-qubit",
+      "name": "Glass Qubit",
+      "repo": "quantum-lab",
+      "group": "learn",
+      "icon": "qubit",
+      "meta": [
+        "Vue",
+        "MIT"
+      ]
+    },
+    {
+      "id": "hearth",
+      "name": "Hearth",
+      "repo": "web-llm",
+      "group": "ai",
+      "icon": "flame",
+      "meta": [
+        "WebGPU",
+        "WebLLM",
+        "MIT"
+      ]
+    },
+    {
+      "id": "kovrune",
+      "name": "Kovrune",
+      "repo": "kovrune",
+      "group": "ai",
+      "icon": "quote",
+      "url": "https://kovrune.pages.dev/",
+      "meta": [
+        "React",
+        "TypeScript",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "equvolve",
+      "name": "EquVolve",
+      "repo": "equvolve",
+      "group": "ai",
+      "icon": "helix",
+      "meta": [
+        "Vue",
+        "Web Workers",
+        "MIT"
+      ]
+    },
+    {
+      "id": "tenbin",
+      "name": "Tenbin",
+      "nativeName": {
+        "text": "天秤",
+        "lang": "ja"
+      },
+      "repo": "japanese-sentiment-analyzer",
+      "group": "ai",
+      "icon": "scale",
+      "meta": [
+        "Vue",
+        "kuromoji",
+        "MIT"
+      ]
+    },
+    {
+      "id": "unsaid",
+      "name": "Unsaid",
+      "repo": "unsaid",
+      "group": "tools",
+      "icon": "braces",
+      "meta": [
+        "React",
+        "TypeScript",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "unsent",
+      "name": "Unsent",
+      "repo": "unsent",
+      "group": "tools",
+      "icon": "files",
+      "meta": [
+        "React",
+        "WebAssembly",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "intact",
+      "name": "Intact",
+      "repo": "intact",
+      "group": "tools",
+      "icon": "doc",
+      "meta": [
+        "Vue",
+        "OOXML",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "plumb",
+      "name": "Plumb",
+      "repo": "plumb",
+      "group": "tools",
+      "icon": "plumb",
+      "meta": [
+        "Vue",
+        "CodeMirror",
+        "MIT"
+      ]
+    },
+    {
+      "id": "assay",
+      "name": "Assay",
+      "repo": "bitcoin-explorer",
+      "group": "explore",
+      "icon": "block",
+      "meta": [
+        "Vue",
+        "SPV",
+        "MIT"
+      ]
+    },
+    {
+      "id": "forkbuild",
+      "name": "ForkBuild",
+      "repo": "forkbuild",
+      "group": "explore",
+      "icon": "bricks",
+      "url": "https://bowo-prasetyo.github.io/forkbuild/",
+      "meta": [
+        "Three.js",
+        "P2P",
+        "MPL-2.0"
+      ]
+    }
+  ],
+  "icons": {
+    "atom": "<circle cx=\"12\" cy=\"12\" r=\"1.6\" fill=\"currentColor\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\" transform=\"rotate(60 12 12)\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"4\" transform=\"rotate(120 12 12)\"/>",
+    "orbit": "<circle cx=\"12\" cy=\"12\" r=\"3.5\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10\" ry=\"5\" transform=\"rotate(-20 12 12)\"/><circle cx=\"20.5\" cy=\"9\" r=\"1.4\" fill=\"currentColor\"/>",
+    "qubit": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><ellipse cx=\"12\" cy=\"12\" rx=\"9\" ry=\"3\"/><path d=\"M12 12 16.5 5.5\"/><circle cx=\"16.5\" cy=\"5.5\" r=\"1.5\" fill=\"currentColor\"/>",
+    "flame": "<path d=\"M12 22c4 0 7-2.8 7-6.8 0-4-3-6.2-4.5-9.7-.6 2.2-1.8 3.4-3 3.9C11.6 6.6 10.5 4 8.5 2 8.6 6 5 9 5 15.2 5 19.2 8 22 12 22z\"/><path d=\"M12 22c-1.7 0-3-1.3-3-3 0-2 1.5-3 3-5 1.5 2 3 3 3 5 0 1.7-1.3 3-3 3z\"/>",
+    "quote": "<path d=\"M4 5h16v11H9l-5 4z\"/><path d=\"M8.5 9.5h3M8.5 12.5h7\"/><path d=\"m15 8 1.5 1.5L19 7\"/>",
+    "helix": "<path d=\"M3 17c3 0 3-10 6-10s3 10 6 10 3-10 6-10\"/><path d=\"M3 7c3 0 3 10 6 10s3-10 6-10 3 10 6 10\" opacity=\".45\"/>",
+    "scale": "<path d=\"M12 3v18M7 21h10M5 7h14\"/><path d=\"m5 7-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z\"/>",
+    "braces": "<path d=\"M8 3H7a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2 2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1M16 3h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2 2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-1\"/>",
+    "files": "<path d=\"M8 3h7l5 5v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z\"/><path d=\"M15 3v5h5\"/><path d=\"M3 7v12a2 2 0 0 0 2 2h9\"/>",
+    "doc": "<path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M14 3v5h5M9 12h7M9 15.5h7M9 19h4\"/><path d=\"M8.5 8.5h3\" stroke-width=\"2.4\"/>",
+    "plumb": "<path d=\"M12 2v6\"/><path d=\"M12 8 7 14l5 8 5-8z\"/><path d=\"M4 2h16\"/>",
+    "block": "<path d=\"M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z\"/><path d=\"m4 7.5 8 4.5 8-4.5M12 12v9\"/><path d=\"m8 5.3 8 4.5\" opacity=\".5\"/>",
+    "bricks": "<path d=\"M3 20h18M5 20V10l7-6 7 6v10\"/><path d=\"M5 14h14M10 14v6M14 10v4M9 10h10\"/>"
+  }
+}

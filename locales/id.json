@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "lang": "id",
+    "dir": "ltr",
+    "nativeName": "Bahasa Indonesia",
+    "short": "ID",
+    "ogLocale": "id_ID",
+    "path": "id/"
+  },
+  "title": "Instruments · Bowo Prasetyo",
+  "metaDescription": "Instruments karya Bowo Prasetyo: aplikasi sumber terbuka yang berjalan di browser Anda: lab sains, AI privat, alat untuk berkas dan teks, penjelajah Bitcoin, serta dunia 3D untuk membangun.",
+  "ogTitle": "Instruments karya Bowo Prasetyo",
+  "tagline": "Perangkat lunak sumber terbuka yang berjalan di browser Anda, dan karya Anda tetap milik Anda.",
+  "ogImageAlt": "Instruments karya Bowo Prasetyo: perangkat lunak yang berjalan di browser Anda, dan karya Anda tetap milik Anda.",
+  "skip": "Langsung ke daftar aplikasi",
+  "homeLabel": "Instruments karya Bowo Prasetyo, kembali ke atas",
+  "navMain": "Utama",
+  "languageMenu": "Bahasa: {language}",
+  "themeToDark": "Beralih ke tema gelap",
+  "themeToLight": "Beralih ke tema terang",
+  "eyebrow": "Aplikasi browser sumber terbuka",
+  "heading": "Perangkat lunak yang berjalan <em>di browser Anda</em>, dan karya Anda tetap <em>milik Anda</em>.",
+  "lede": "Lab sains untuk bereksperimen, AI yang berjalan di perangkat Anda sendiri, serta alat sehari-hari untuk berkas dan teks. Buka tautannya dan langsung mulai: tanpa instalasi, tanpa perlu membuat akun.",
+  "principleDeviceTitle": "Berjalan di perangkat Anda",
+  "principleDeviceText": "Semua komputasi terjadi di browser Anda. Jika sebuah aplikasi perlu terhubung ke internet, misalnya untuk mengunduh model, memakai API blockchain, atau masuk ke dunia bersama, aplikasi itu akan memberi tahu Anda.",
+  "principlePrivateTitle": "Privat sejak awal",
+  "principlePrivateText": "Tanpa akun, dan alat untuk berkas Anda tidak pernah mengunggahnya.",
+  "principleOpenTitle": "Sumber terbuka",
+  "principleOpenText": "Setiap aplikasi berlisensi MIT atau MPL-2.0. Silakan baca kodenya, fork, dan host sendiri.",
+  "statsLabel": "Sekilas",
+  "statApps": { "other": "aplikasi, semuanya siap dipakai" },
+  "statAreas": { "other": "bidang, dari fisika hingga PDF" },
+  "statAccounts": { "other": "akun yang perlu dibuat" },
+  "statLanguages": { "other": "bahasa di Quantica & Physica" },
+  "filterLabel": "Saring menurut bidang",
+  "filterAll": "Semua",
+  "searchLabel": "Cari aplikasi",
+  "searchPlaceholder": "Cari, mis. pdf atau qubit",
+  "empty": "Tidak ada aplikasi yang cocok dengan pencarian itu.",
+  "openApp": "Buka aplikasi",
+  "source": "Kode sumber",
+  "sourceLabel": "Kode sumber {name} di GitHub",
+  "openTitle": "Dibangun secara terbuka",
+  "openText": "Bebas dipakai, dipelajari, diperbaiki, dan dibagikan. Ide dan laporan bug sangat diterima di halaman GitHub setiap aplikasi, lewat tombol Kode sumber. Riset dan proyek lain yang bukan aplikasi browser juga ada di GitHub.",
+  "openButton": "Semua proyek di GitHub",
+  "footer": "Instruments karya <link>Bowo Prasetyo</link>. Halaman ini tidak memakai cookie, font dari situs lain, maupun analitik.",
+  "footerSource": "Kode sumber halaman ini",
+  "groups": {
+    "learn": {
+      "nav": "Belajar",
+      "name": "Belajar sains",
+      "blurb": "Lab interaktif, masing-masing tentang satu gagasan: tebak apa yang akan terjadi, jalankan eksperimennya, lalu lihat penjelasannya."
+    },
+    "ai": {
+      "nav": "AI",
+      "name": "AI di perangkat Anda",
+      "blurb": "Model bahasa, riset, dan machine learning yang berjalan secara lokal, dengan hasil yang bisa Anda telusuri dan periksa."
+    },
+    "tools": {
+      "nav": "Alat",
+      "name": "Alat sehari-hari yang privat",
+      "blurb": "Sunting dokumen, teks, dan berkas tanpa mengunggahnya. Bisa dipakai offline juga."
+    },
+    "explore": {
+      "nav": "Jelajah",
+      "name": "Jelajahi dan bangun",
+      "blurb": "Penjelajah Bitcoin yang memverifikasi, bukan sekadar percaya, dan dunia 3D untuk membangun bersama teman."
+    }
+  },
+  "projects": {
+    "quantica": {
+      "tag": "Jelajahi dunia kuantum lewat eksperimen",
+      "desc": "Tebak, jalankan, dan jelaskan: dari efek fotolistrik dan celah ganda hingga penerowongan, spin, dan uji Bell. Tersedia dalam bahasa Inggris, Bahasa Indonesia, dan bahasa Jepang.",
+      "keys": "kuantum fisika mekanika celah ganda keterkaitan spin pendidikan"
+    },
+    "physica": {
+      "tag": "Ruang, waktu, dan gerak, langsung dicoba",
+      "desc": "Laboratorium fisika interaktif untuk gerak, relativitas, gravitasi, dan kosmologi. Tebak dulu, lalu jalankan eksperimennya untuk melihat buktinya.",
+      "keys": "fisika relativitas gravitasi kosmologi orbit mekanika pendidikan"
+    },
+    "glass-qubit": {
+      "tag": "Komputer kuantum yang bisa Anda lihat isinya",
+      "desc": "Pelajari cara kerja komputer kuantum dengan mencobanya sendiri. Terapkan gerbang pada satu, dua, dan tiga qubit, lalu amati semua efeknya sekaligus, dengan pelajaran terpandu.",
+      "keys": "komputasi kuantum qubit gerbang sirkuit superposisi"
+    },
+    "hearth": {
+      "tag": "Chat AI privat yang tinggal di browser Anda",
+      "desc": "Menjalankan model terbuka seperti Qwen, Llama, Gemma, dan Phi di GPU Anda sendiri. Unduh model sekali, lalu bisa dipakai offline tanpa server atau akun, dan bisa menjawab pertanyaan tentang dokumen Anda.",
+      "keys": "obrolan lokal dokumen"
+    },
+    "kovrune": {
+      "tag": "Jawaban yang bisa Anda periksa",
+      "desc": "Aplikasi riset yang mengutamakan perangkat lokal. Tanyakan tentang dokumen Anda sendiri, dan jika mau, juga Wikipedia dan makalah ilmiah. Setiap jawaban mengutip sumbernya, dan setiap kutipan diverifikasi.",
+      "keys": "riset penelitian kutipan sumber makalah dokumen"
+    },
+    "equvolve": {
+      "tag": "Saksikan persamaan berevolusi",
+      "desc": "Ubah rumus atau CSV menjadi persamaan yang mudah dibaca dengan pemrograman genetik, langsung di browser Anda. Regresi simbolik yang bisa Anda ikuti langkah demi langkah.",
+      "keys": "pemrograman genetik regresi simbolik pencocokan kurva pembelajaran mesin"
+    },
+    "tenbin": {
+      "tag": "Analisis sentimen ulasan berbahasa Jepang yang bisa dijelaskan",
+      "desc": "Penganalisis berbasis aturan untuk ulasan berbahasa Jepang yang menunjukkan alasan keputusannya: skor per aspek dan kamus pengguna, semuanya di browser.",
+      "keys": "jepang sentimen ulasan analisis bahasa"
+    },
+    "unsaid": {
+      "tag": "Alat sehari-hari untuk apa yang Anda ketik",
+      "desc": "Rapikan JSON; konversi CSV, YAML, dan XML; hitung kata; konversi satuan dan zona waktu; periksa kontras; buat hash teks. Rangkai beberapa alat menjadi alur kerja yang bisa dibagikan.",
+      "keys": "konversi kata sandi kontras satuan teks pengembang zona waktu"
+    },
+    "unsent": {
+      "tag": "Alat berkas yang tidak pernah mengunggah",
+      "desc": "Gabungkan PDF; konversi gambar, Excel, CSV, dan JSON; buat zip, ganti nama, atau hitung hash berkas. Sekaligus banyak, dengan alur kerja yang bisa dipakai ulang, semuanya di perangkat Anda.",
+      "keys": "gabung gambar konversi berkas massal"
+    },
+    "intact": {
+      "tag": "Editor .docx yang privat",
+      "desc": "Perbaiki dokumen Word di browser Anda dan biarkan sisanya utuh: tanpa unggah, tanpa akun, dan tidak ada yang berubah selain bagian yang Anda sunting.",
+      "keys": "dokumen penyunting lacak perubahan"
+    },
+    "plumb": {
+      "tag": "Sunting berkas teks di komputer Anda",
+      "desc": "Editor tanpa instalasi untuk berkas teks dan Markdown lokal. Bisa dipakai offline tanpa server, jadi teks Anda tidak pernah meninggalkan komputer Anda. Paling baik di Chrome dan Edge.",
+      "keys": "penyunting teks kode"
+    },
+    "assay": {
+      "tag": "Penjelajah Bitcoin yang memeriksa sebelum menampilkan",
+      "desc": "Browser Anda sendiri yang memverifikasi proof of work, bukti Merkle, tingkat kesulitan, dan chainwork, alih-alih memercayai API. Jangan percaya, verifikasi.",
+      "keys": "penjelajah bukti kripto"
+    },
+    "forkbuild": {
+      "tag": "Remix apa saja. Karya Anda milik Anda.",
+      "desc": "Membangun dalam 3D langsung di browser Anda. Susun balok menjadi rumah, jembatan, hingga desa, remix karya orang lain, lalu jelajahi bersama teman.",
+      "keys": "bangun permainan dunia multipemain balok"
+    }
+  }
+}
