@@ -27,7 +27,7 @@ After changing any of the first three, rebuild the pages (Node 18 or later, no d
 node tools/build.mjs
 ```
 
-`node tools/build.mjs --check` writes nothing; it fails if a page is out of date or a translation is broken (an unknown key, a missing `{placeholder}` or `<em>` tag, a missing plural form). CI runs it on every pull request. A text not yet translated shows in English, marked `lang="en"`, and the check lists it as a warning.
+`node tools/build.mjs --check` writes nothing; it fails if a page is out of date, a translation key is missing or unknown, a placeholder or rich-text tag differs, a plural form is missing, localized metadata is incomplete, or search keywords are not localized. Missing translations fail CI unless the exact key is explicitly listed in `tools/i18n-fallbacks.json`; approved fallbacks remain visibly marked `lang="en"`. Keep that allowlist empty unless a temporary fallback is intentional. Shared Indonesian/Japanese terminology decisions live in `tools/i18n-glossary.json.
 
 **To add a project:** add it to `projects` in `src/catalog.json`, add its `tag`, `desc` and `keys` under the same id in each `locales/*.json`, then build. Search covers the visitor's language and the English keywords, so "pdf" works everywhere.
 
