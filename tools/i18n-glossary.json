@@ -1,0 +1,53 @@
+{
+  "$comment": "Editorial reference for consistent Indonesian and Japanese localization. Preserve product names and standard technical identifiers.",
+  "terms": [
+    {
+      "source": "local-first",
+      "id": "mengutamakan perangkat lokal",
+      "ja": "ローカルファースト",
+      "note": "Prioritize local processing; do not imply every feature is permanently offline."
+    },
+    {
+      "source": "machine learning",
+      "id": "pembelajaran mesin",
+      "ja": "機械学習",
+      "note": "Use localized Indonesian wording in explanatory prose."
+    },
+    {
+      "source": "research",
+      "id": "riset",
+      "ja": "調査・研究",
+      "note": "Indonesian concise UI uses riset; Japanese depends on context."
+    },
+    {
+      "source": "private",
+      "id": "privat",
+      "ja": "プライベート",
+      "note": "Avoid implying guarantees beyond stated product behavior."
+    },
+    {
+      "source": "browser",
+      "id": "browser",
+      "ja": "ブラウザ",
+      "note": "Keep common vocabulary recognizable; peramban is an optional formal Indonesian alternative."
+    },
+    {
+      "source": "quantum computer",
+      "id": "komputer kuantum",
+      "ja": "量子コンピュータ",
+      "note": "Use standard scientific terminology."
+    },
+    {
+      "source": "qubit",
+      "id": "qubit",
+      "ja": "量子ビット",
+      "note": "Retain qubit as an Indonesian search synonym."
+    },
+    {
+      "source": "offline",
+      "id": "offline",
+      "ja": "オフライン",
+      "note": "Do not use where an online API or download is required."
+    }
+  ]
+}

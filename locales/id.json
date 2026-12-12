@@ -28,10 +28,18 @@
   "principleOpenTitle": "Sumber terbuka",
   "principleOpenText": "Setiap aplikasi berlisensi MIT atau MPL-2.0. Silakan baca kodenya, fork, dan host sendiri.",
   "statsLabel": "Sekilas",
-  "statApps": { "other": "aplikasi, semuanya siap dipakai" },
-  "statAreas": { "other": "bidang, dari fisika hingga PDF" },
-  "statAccounts": { "other": "akun yang perlu dibuat" },
-  "statLanguages": { "other": "bahasa di Quantica & Physica" },
+  "statApps": {
+    "other": "aplikasi, semuanya siap dipakai"
+  },
+  "statAreas": {
+    "other": "bidang, dari fisika hingga PDF"
+  },
+  "statAccounts": {
+    "other": "akun yang perlu dibuat"
+  },
+  "statLanguages": {
+    "other": "bahasa di Quantica & Physica"
+  },
   "filterLabel": "Saring menurut bidang",
   "filterAll": "Semua",
   "searchLabel": "Cari aplikasi",
@@ -54,7 +62,7 @@
     "ai": {
       "nav": "AI",
       "name": "AI di perangkat Anda",
-      "blurb": "Model bahasa, riset, dan machine learning yang berjalan secara lokal, dengan hasil yang bisa Anda telusuri dan periksa."
+      "blurb": "Model bahasa, riset, dan pembelajaran mesin yang berjalan secara lokal, dengan hasil yang bisa Anda telusuri dan periksa."
     },
     "tools": {
       "nav": "Alat",
@@ -79,12 +87,12 @@
       "keys": "fisika relativitas gravitasi kosmologi orbit mekanika pendidikan"
     },
     "glass-qubit": {
-      "tag": "Komputer kuantum yang bisa Anda lihat isinya",
+      "tag": "Komputer kuantum dengan cara kerja yang terlihat",
       "desc": "Pelajari cara kerja komputer kuantum dengan mencobanya sendiri. Terapkan gerbang pada satu, dua, dan tiga qubit, lalu amati semua efeknya sekaligus, dengan pelajaran terpandu.",
-      "keys": "komputasi kuantum qubit gerbang sirkuit superposisi"
+      "keys": "komputasi kuantum komputer kuantum qubit gerbang sirkuit superposisi"
     },
     "hearth": {
-      "tag": "Chat AI privat yang tinggal di browser Anda",
+      "tag": "Obrolan AI privat yang berjalan di browser Anda",
       "desc": "Menjalankan model terbuka seperti Qwen, Llama, Gemma, dan Phi di GPU Anda sendiri. Unduh model sekali, lalu bisa dipakai offline tanpa server atau akun, dan bisa menjawab pertanyaan tentang dokumen Anda.",
       "keys": "obrolan lokal dokumen"
     },
@@ -111,21 +119,21 @@
     "unsent": {
       "tag": "Alat berkas yang tidak pernah mengunggah",
       "desc": "Gabungkan PDF; konversi gambar, Excel, CSV, dan JSON; buat zip, ganti nama, atau hitung hash berkas. Sekaligus banyak, dengan alur kerja yang bisa dipakai ulang, semuanya di perangkat Anda.",
-      "keys": "gabung gambar konversi berkas massal"
+      "keys": "pdf gabung penggabung pdf gambar konversi excel xlsx zip berkas massal"
     },
     "intact": {
       "tag": "Editor .docx yang privat",
       "desc": "Perbaiki dokumen Word di browser Anda dan biarkan sisanya utuh: tanpa unggah, tanpa akun, dan tidak ada yang berubah selain bagian yang Anda sunting.",
-      "keys": "dokumen penyunting lacak perubahan"
+      "keys": "docx word dokumen penyunting editor dokumen lacak perubahan"
     },
     "plumb": {
       "tag": "Sunting berkas teks di komputer Anda",
-      "desc": "Editor tanpa instalasi untuk berkas teks dan Markdown lokal. Bisa dipakai offline tanpa server, jadi teks Anda tidak pernah meninggalkan komputer Anda. Paling baik di Chrome dan Edge.",
+      "desc": "Editor tanpa instalasi untuk berkas teks dan Markdown lokal. Bisa dipakai offline tanpa server, jadi teks Anda tidak pernah meninggalkan perangkat Anda. Paling baik di Chrome dan Edge.",
       "keys": "penyunting teks kode"
     },
     "assay": {
       "tag": "Penjelajah Bitcoin yang memeriksa sebelum menampilkan",
-      "desc": "Browser Anda sendiri yang memverifikasi proof of work, bukti Merkle, tingkat kesulitan, dan chainwork, alih-alih memercayai API. Jangan percaya, verifikasi.",
+      "desc": "Browser Anda sendiri memverifikasi proof of work, bukti Merkle, tingkat kesulitan, dan chainwork, alih-alih memercayai API. Jangan percaya, verifikasi.",
       "keys": "penjelajah bukti kripto"
     },
     "forkbuild": {

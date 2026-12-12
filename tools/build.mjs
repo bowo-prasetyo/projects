@@ -21,6 +21,8 @@ const source = locales[SOURCE];
 
 const errors = [];
 const warnings = [];
+const fallbackPolicy = read("tools/i18n-fallbacks.json");
+const glossary = read("tools/i18n-glossary.json");
 
 // ---------- Checks ----------
 
@@ -43,6 +45,26 @@ const tags = s => [...s.matchAll(/<\/?(\w+)>/g)].map(m => m[0]).sort().join(",")
 const variants = v => typeof v === "string" ? [v] : Object.values(v);
 
 const sourceFlat = flatten(source);
+if (new Set(catalog.locales).size !== catalog.locales.length) errors.push("catalog.locales contains duplicate language codes");
+if (SOURCE !== "en") errors.push("The first catalog locale must remain the English source locale");
+for (const [lang, messages] of Object.entries(locales)) {
+  const meta = messages._meta || {};
+  const expectedPath = lang === SOURCE ? "" : lang + "/";
+  if (meta.path !== expectedPath) errors.push(lang + ': _meta.path must be "' + expectedPath + '"');
+  for (const key of ["tagline", "metaDescription", "ogTitle", "ogImageAlt"])
+    if (typeof messages[key] !== "string" || !messages[key].trim()) errors.push(lang + ": " + key + " is required for localized metadata");
+}
+for (const lang of catalog.locales)
+  if (!Array.isArray(fallbackPolicy[lang])) errors.push(lang + ": tools/i18n-fallbacks.json must define an array");
+for (const lang of Object.keys(fallbackPolicy))
+  if (!catalog.locales.includes(lang)) errors.push('Fallback policy references unknown locale "' + lang + '" ');
+if (!Array.isArray(glossary.terms)) errors.push("Glossary must contain a terms array");
+const glossarySources = new Set();
+for (const [i, term] of (glossary.terms || []).entries()) {
+  if (!term.source || !term.id || !term.ja || !term.note) errors.push("Glossary term " + (i + 1) + ": source, id, ja and note are required");
+  if (glossarySources.has(term.source)) errors.push('Glossary: duplicate source term "' + term.source + '" ');
+  glossarySources.add(term.source);
+}
 for (const g of catalog.groups) for (const f of ["nav", "name", "blurb"])
   if (!sourceFlat[`groups.${g.id}.${f}`]) errors.push(`${SOURCE}: missing groups.${g.id}.${f}`);
 for (const p of catalog.projects) for (const f of ["tag", "desc", "keys"])
@@ -72,8 +94,19 @@ for (const [lang, messages] of Object.entries(locales)) {
       if (tags(v) !== tags(refText)) errors.push(`${lang}: "${key}" must use the same tags as ${SOURCE}: ${tags(refText) || "none"}`);
     }
   }
-  for (const key of Object.keys(sourceFlat))
-    if (!(key in flat)) warnings.push(`${lang}: "${key}" is not translated, so it is shown in ${SOURCE}`);
+  for (const key of Object.keys(sourceFlat)) {
+    if (key in flat) continue;
+    if ((fallbackPolicy[lang] || []).includes(key)) warnings.push(lang + ': "' + key + '" uses an explicitly approved ' + SOURCE + ' fallback');
+    else errors.push(lang + ': "' + key + '" is missing; translate it or explicitly approve its fallback in tools/i18n-fallbacks.json');
+  }
+  for (const key of (fallbackPolicy[lang] || []))
+    if (!(key in sourceFlat)) errors.push(lang + ': fallback policy contains unknown key "' + key + '" ');
+  for (const p of catalog.projects) {
+    const key = "projects." + p.id + ".keys";
+    const terms = flat[key];
+    if (typeof terms !== "string" || terms.trim().split(/\\s+/).length < 2) errors.push(lang + ': "' + key + '" needs at least two searchable terms');
+    if (lang !== SOURCE && terms === sourceFlat[key]) errors.push(lang + ': "' + key + '" duplicates the English search keywords; add localized synonyms');
+  }
 }
 
 // ---------- Rendering ----------
