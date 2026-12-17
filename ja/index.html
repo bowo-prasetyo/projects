@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Instruments · Bowo Prasetyo</title>
-<meta name="description" content="Instruments は Bowo Prasetyo が作った、ブラウザで動くオープンソースのアプリ集です。科学の実験室、プライベートな AI、ファイルとテキストのツール、Bitcoin エクスプローラー、3D で建築できる世界を収録しています。">
+<meta name="description" content="Instruments は Bowo Prasetyo が作った、ブラウザで動くオープンソースのアプリ集です。科学の実験室、プライベートな AI、ファイルとテキストのツール、Bitcoin エクスプローラー、3D で建築できる世界、そしてゆっくりした時間のための静かなアプリを収録しています。">
 <link rel="canonical" href="https://bowo-prasetyo.github.io/projects/ja/">
 <link rel="alternate" hreflang="en" href="https://bowo-prasetyo.github.io/projects/">
 <link rel="alternate" hreflang="id" href="https://bowo-prasetyo.github.io/projects/id/">
@@ -46,6 +46,7 @@
       <a class="hide-sm" href="#ai">AI</a>
       <a class="hide-sm" href="#tools">ツール</a>
       <a class="hide-sm" href="#explore">探索</a>
+      <a class="hide-sm" href="#quiet">静けさ</a>
       <a href="https://github.com/bowo-prasetyo" rel="me" translate="no">GitHub</a>
       <details class="lang">
         <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-name" aria-hidden="true">日本語</span><span class="vh">言語：日本語</span></summary>
@@ -65,7 +66,7 @@
     <div>
       <p class="eyebrow">オープンソースのブラウザアプリ</p>
       <h1><em>ブラウザの中で</em>動き、あなたの作業を<em>あなたのもの</em>に保つソフトウェア。</h1>
-      <p class="lede">実験できる科学ラボ、あなたのパソコンで動く AI、そして毎日使えるファイルとテキストのツール。リンクを開けばすぐに始められます。インストールもアカウント登録も要りません。</p>
+      <p class="lede">実験できる科学ラボ、あなたのパソコンで動く AI、毎日使えるファイルとテキストのツール、そしてゆっくりした時間のための静かなアプリ。リンクを開けばすぐに始められます。インストールもアカウント登録も要りません。</p>
     </div>
     <ul class="principles">
       <li>
@@ -74,7 +75,7 @@
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <div><strong>設計からプライベート</strong><span>アカウントは不要。ファイル用のツールがファイルをアップロードすることもありません。</span></div>
+        <div><strong>設計からプライベート</strong><span>アカウントは不要。ファイル用のツールがファイルをアップロードすることはなく、静かな習慣のアプリは書いたものをあなたの端末に残します。</span></div>
       </li>
       <li>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
@@ -84,21 +85,22 @@
   </section>
 
   <div class="stats" role="group" aria-label="数字で見る">
-    <div class="stat"><b>13</b><span>アプリ（すべて公開中）</span></div>
-    <div class="stat"><b>4</b><span>分野（物理から PDF まで）</span></div>
+    <div class="stat"><b>18</b><span>アプリ（すべて公開中）</span></div>
+    <div class="stat"><b>5</b><span>分野（物理から PDF まで）</span></div>
     <div class="stat"><b>0</b><span>必要なアカウント</span></div>
-    <div class="stat"><b>3</b><span>言語に対応（Quantica と Physica）</span></div>
+    <div class="stat"><b>3</b><span>言語に対応（7つのアプリ）</span></div>
   </div>
 </div>
 
 <div class="toolbar" id="toolbar">
   <div class="wrap">
     <div class="chips" role="group" aria-label="分野で絞り込む" id="chips">
-      <button type="button" class="chip" data-filter="all" aria-pressed="true">すべて<small>13</small></button>
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">すべて<small>18</small></button>
       <button type="button" class="chip" data-filter="learn" aria-pressed="false"><i style="--c: var(--learn)"></i>科学を学ぶ<small>3</small></button>
       <button type="button" class="chip" data-filter="ai" aria-pressed="false"><i style="--c: var(--ai)"></i>手元で動く AI<small>4</small></button>
       <button type="button" class="chip" data-filter="tools" aria-pressed="false"><i style="--c: var(--tools)"></i>プライベートな日常ツール<small>4</small></button>
       <button type="button" class="chip" data-filter="explore" aria-pressed="false"><i style="--c: var(--explore)"></i>探索して、つくる<small>2</small></button>
+      <button type="button" class="chip" data-filter="quiet" aria-pressed="false"><i style="--c: var(--quiet)"></i>静かな習慣<small>5</small></button>
     </div>
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -344,6 +346,94 @@
         <div class="actions">
           <a class="btn primary" href="https://bowo-prasetyo.github.io/forkbuild/">アプリを開く <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flip"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           <a class="btn" href="https://github.com/bowo-prasetyo/forkbuild" aria-label="ForkBuild のソースコード（GitHub）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> ソース</a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="group" id="quiet" style="--c: var(--quiet)" aria-labelledby="h-quiet">
+      <div class="group-head">
+        <h2 id="h-quiet">静かな習慣</h2>
+        <p>ゆっくりした時間のための、5つの姉妹アプリ。ワリ・ソンゴの静かな伝統と日本の家に着想を得ています。書いたものはあなたの端末に残り、オフラインでも使えます。</p>
+      </div>
+      <div class="grid">
+      <article class="card" style="--c: var(--quiet)" data-group="quiet"
+               data-search="Engawa 縁側 心の内と庭のあいだにある、静かな縁側 日々の言葉のカードがついた自分だけの日記、やさしい音の風景、そして同じ時刻に訪れた人がみな同じリズムで呼吸する静かな茶室。オフラインでも使えます。 日記 ジャーナル 環境音 茶室 呼吸 ふりかえり 縁側 えんがわ journal diary soundscape ambient tea house breathing calm reflection Vue PWA MPL-2.0">
+        <div class="card-top">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5 12 4l10 4.5"/><path d="M5 7.2V17M19 7.2V17"/><path d="M3 17h18M4 20.5h16"/></svg></div>
+          <div>
+            <h3><a href="https://bowo-prasetyo.github.io/engawa/" translate="no">Engawa 縁側</a></h3>
+            <p class="tag">心の内と庭のあいだにある、静かな縁側</p>
+          </div>
+        </div>
+        <p class="desc">日々の言葉のカードがついた自分だけの日記、やさしい音の風景、そして同じ時刻に訪れた人がみな同じリズムで呼吸する静かな茶室。オフラインでも使えます。</p>
+        <div class="meta" translate="no"><span>Vue</span><span>PWA</span><span>MPL-2.0</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://bowo-prasetyo.github.io/engawa/">アプリを開く <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flip"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="https://github.com/bowo-prasetyo/engawa" aria-label="Engawa のソースコード（GitHub）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> ソース</a>
+        </div>
+      </article>
+      <article class="card" style="--c: var(--quiet)" data-group="quiet"
+               data-search="Tsugite 継手 日々の小さなかけらを集め、ひとつのかたちに綴じる、静かな作業台 小さな気づきをかけらとして集め、継ぎ目ごとにつないで、小品、連句、寓話、思い出のコラージュに仕上げます。オフラインでも使えます。 ノート 書く 日記 小品 連句 コラージュ 継手 つぎて notebook writing journal vignette poetry renga collage creative Vue PWA MPL-2.0">
+        <div class="card-top">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5h6v19H9z"/><path d="m9 8.5 3 2 3-2M9 14.5l3 2 3-2"/></svg></div>
+          <div>
+            <h3><a href="https://bowo-prasetyo.github.io/tsugite/" translate="no">Tsugite 継手</a></h3>
+            <p class="tag">日々の小さなかけらを集め、ひとつのかたちに綴じる、静かな作業台</p>
+          </div>
+        </div>
+        <p class="desc">小さな気づきをかけらとして集め、継ぎ目ごとにつないで、小品、連句、寓話、思い出のコラージュに仕上げます。オフラインでも使えます。</p>
+        <div class="meta" translate="no"><span>Vue</span><span>PWA</span><span>MPL-2.0</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://bowo-prasetyo.github.io/tsugite/">アプリを開く <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flip"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="https://github.com/bowo-prasetyo/tsugite" aria-label="Tsugite のソースコード（GitHub）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> ソース</a>
+        </div>
+      </article>
+      <article class="card" style="--c: var(--quiet)" data-group="quiet"
+               data-search="Ishizue 礎 重さをあずける礎石 世界が騒がしくなったときのための、呼吸のペースと自分の言葉。オフラインでも、最初のひと呼吸はワンタップで始められます。 呼吸 深呼吸 落ち着く グラウンディング ストレス 礎 いしずえ breathing breath calm grounding stress overwhelm anchor Vue PWA MPL-2.0">
+        <div class="card-top">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2.5h4v10h-4z"/><path d="M5 18.5c-.4-3.4 1.6-5.7 4.5-6h5c2.9.3 4.9 2.6 4.5 6z"/><path d="M2.5 21.5h19"/></svg></div>
+          <div>
+            <h3><a href="https://bowo-prasetyo.github.io/ishizue/" translate="no">Ishizue 礎</a></h3>
+            <p class="tag">重さをあずける礎石</p>
+          </div>
+        </div>
+        <p class="desc">世界が騒がしくなったときのための、呼吸のペースと自分の言葉。オフラインでも、最初のひと呼吸はワンタップで始められます。</p>
+        <div class="meta" translate="no"><span>Vue</span><span>PWA</span><span>MPL-2.0</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://bowo-prasetyo.github.io/ishizue/">アプリを開く <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flip"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="https://github.com/bowo-prasetyo/ishizue" aria-label="Ishizue のソースコード（GitHub）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> ソース</a>
+        </div>
+      </article>
+      <article class="card" style="--c: var(--quiet)" data-group="quiet"
+               data-search="Tsumugi 紡ぎ 二本の繊維を、一本の糸に 毎日、心に抱く静かな問いと、外へ届ける小さな親切をひとつずつ。ふたつがどう出会ったかを、自分だけの糸として残せます。 親切 ふりかえり 問い 日記 カード 思いやり 紡ぎ つむぎ kindness reflection journal question daily card care Vue PWA MPL-2.0">
+        <div class="card-top">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3.5h11M4 20.5h11M6 3.5v17M13 3.5v17"/><path d="m6 8 7 2.5M6 12.5 13 15"/><path d="M13 17c4 0 7-1.5 7-4.5S17 9 20 6"/></svg></div>
+          <div>
+            <h3><a href="https://bowo-prasetyo.github.io/tsumugi/" translate="no">Tsumugi 紡ぎ</a></h3>
+            <p class="tag">二本の繊維を、一本の糸に</p>
+          </div>
+        </div>
+        <p class="desc">毎日、心に抱く静かな問いと、外へ届ける小さな親切をひとつずつ。ふたつがどう出会ったかを、自分だけの糸として残せます。</p>
+        <div class="meta" translate="no"><span>Vue</span><span>PWA</span><span>MPL-2.0</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://bowo-prasetyo.github.io/tsumugi/">アプリを開く <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flip"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="https://github.com/bowo-prasetyo/tsumugi" aria-label="Tsumugi のソースコード（GitHub）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> ソース</a>
+        </div>
+      </article>
+      <article class="card" style="--c: var(--quiet)" data-group="quiet"
+               data-search="Shikii 敷居 敷居の前でひと息おいて、心をこめてまたぐ 初めての場所に着いたとき、客や主人になるとき、つまずきを正すときのための、毎日の敷居カード。鍵をかけられる自分だけのフィールドノートつき。 作法 マナー 礼儀 文化 客 もてなし フィールドノート 敷居 しきい etiquette manners culture courtesy guest host hospitality field notes cards Vue PWA MPL-2.0">
+        <div class="card-top">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17V3.5h16V17"/><path d="M12 3.5V17M16 3.5V17M12 8h8M12 12.5h8"/><path d="M2 17h20v3.5H2z"/></svg></div>
+          <div>
+            <h3><a href="https://bowo-prasetyo.github.io/shikii/" translate="no">Shikii 敷居</a></h3>
+            <p class="tag">敷居の前でひと息おいて、心をこめてまたぐ</p>
+          </div>
+        </div>
+        <p class="desc">初めての場所に着いたとき、客や主人になるとき、つまずきを正すときのための、毎日の敷居カード。鍵をかけられる自分だけのフィールドノートつき。</p>
+        <div class="meta" translate="no"><span>Vue</span><span>PWA</span><span>MPL-2.0</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://bowo-prasetyo.github.io/shikii/">アプリを開く <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flip"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="https://github.com/bowo-prasetyo/shikii" aria-label="Shikii のソースコード（GitHub）"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg> ソース</a>
         </div>
       </article>
       </div>

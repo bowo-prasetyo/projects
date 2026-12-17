@@ -8,7 +8,7 @@
     "path": "id/"
   },
   "title": "Instruments · Bowo Prasetyo",
-  "metaDescription": "Instruments karya Bowo Prasetyo: aplikasi sumber terbuka yang berjalan di browser Anda: lab sains, AI privat, alat untuk berkas dan teks, penjelajah Bitcoin, serta dunia 3D untuk membangun.",
+  "metaDescription": "Instruments karya Bowo Prasetyo: aplikasi sumber terbuka yang berjalan di browser Anda: lab sains, AI privat, alat untuk berkas dan teks, penjelajah Bitcoin, dunia 3D untuk membangun, serta aplikasi tenang untuk saat-saat yang lebih pelan.",
   "ogTitle": "Instruments karya Bowo Prasetyo",
   "tagline": "Perangkat lunak sumber terbuka yang berjalan di browser Anda, dan karya Anda tetap milik Anda.",
   "ogImageAlt": "Instruments karya Bowo Prasetyo: perangkat lunak yang berjalan di browser Anda, dan karya Anda tetap milik Anda.",
@@ -20,11 +20,11 @@
   "themeToLight": "Beralih ke tema terang",
   "eyebrow": "Aplikasi browser sumber terbuka",
   "heading": "Perangkat lunak yang berjalan <em>di browser Anda</em>, dan karya Anda tetap <em>milik Anda</em>.",
-  "lede": "Lab sains untuk bereksperimen, AI yang berjalan di perangkat Anda sendiri, serta alat sehari-hari untuk berkas dan teks. Buka tautannya dan langsung mulai: tanpa instalasi, tanpa perlu membuat akun.",
+  "lede": "Lab sains untuk bereksperimen, AI yang berjalan di perangkat Anda sendiri, alat sehari-hari untuk berkas dan teks, serta aplikasi tenang untuk saat-saat yang lebih pelan. Buka tautannya dan langsung mulai: tanpa instalasi, tanpa perlu membuat akun.",
   "principleDeviceTitle": "Berjalan di perangkat Anda",
   "principleDeviceText": "Semua komputasi terjadi di browser Anda. Jika sebuah aplikasi perlu terhubung ke internet, misalnya untuk mengunduh model, memakai API blockchain, atau masuk ke dunia bersama, aplikasi itu akan memberi tahu Anda.",
   "principlePrivateTitle": "Privat sejak awal",
-  "principlePrivateText": "Tanpa akun, dan alat untuk berkas Anda tidak pernah mengunggahnya.",
+  "principlePrivateText": "Tanpa akun. Alat untuk berkas Anda tidak pernah mengunggahnya, dan aplikasi praktik yang tenang menyimpan tulisan Anda di perangkat Anda.",
   "principleOpenTitle": "Sumber terbuka",
   "principleOpenText": "Setiap aplikasi berlisensi MIT atau MPL-2.0. Silakan baca kodenya, fork, dan host sendiri.",
   "statsLabel": "Sekilas",
@@ -38,7 +38,7 @@
     "other": "akun yang perlu dibuat"
   },
   "statLanguages": {
-    "other": "bahasa di Quantica & Physica"
+    "other": "bahasa di tujuh aplikasi"
   },
   "filterLabel": "Saring menurut bidang",
   "filterAll": "Semua",
@@ -73,6 +73,11 @@
       "nav": "Jelajah",
       "name": "Jelajahi dan bangun",
       "blurb": "Penjelajah Bitcoin yang memverifikasi, bukan sekadar percaya, dan dunia 3D untuk membangun bersama teman."
+    },
+    "quiet": {
+      "nav": "Tenang",
+      "name": "Praktik yang tenang",
+      "blurb": "Lima aplikasi bersaudara untuk saat-saat yang lebih pelan, berakar pada tradisi hening Wali Songo dan rumah Jepang. Tulisan Anda tetap di perangkat Anda, dan semuanya bisa dipakai offline."
     }
   },
   "projects": {
@@ -140,6 +145,31 @@
       "tag": "Remix apa saja. Karya Anda milik Anda.",
       "desc": "Membangun dalam 3D langsung di browser Anda. Susun balok menjadi rumah, jembatan, hingga desa, remix karya orang lain, lalu jelajahi bersama teman.",
       "keys": "bangun permainan dunia multipemain balok"
+    },
+    "engawa": {
+      "tag": "Beranda yang tenang di antara ruang batin Anda dan taman",
+      "desc": "Jurnal pribadi dengan kartu hikmah harian, suasana suara yang lembut, dan rumah teh yang hening tempat semua pengunjung pada jam yang sama bernapas seirama. Bisa dipakai offline.",
+      "keys": "jurnal buku harian suara tenang rumah teh napas refleksi"
+    },
+    "tsugite": {
+      "tag": "Studio tenang untuk merangkai serpihan sehari-hari",
+      "desc": "Kumpulkan pengamatan kecil sebagai serpihan, lalu sambungkan, jahitan demi jahitan, menjadi kisah pendek, sajak berantai, fabel, dan kolase kenangan. Bisa dipakai offline.",
+      "keys": "catatan menulis jurnal kisah puisi kolase kreatif"
+    },
+    "ishizue": {
+      "tag": "Batu umpak tempat menumpukan beban",
+      "desc": "Napas yang teratur dan kata-kata Anda sendiri, untuk saat dunia terasa bising. Napas pertama hanya sejauh satu ketukan, bahkan saat offline.",
+      "keys": "napas pernapasan tenang menenangkan diri jangkar kewalahan"
+    },
+    "tsumugi": {
+      "tag": "Dua helai, dipintal menjadi satu benang",
+      "desc": "Setiap hari, satu pertanyaan hening untuk direnungkan dan satu kebaikan kecil untuk dilakukan. Simpan benang pribadi tentang pertemuan keduanya.",
+      "keys": "kebaikan refleksi renungan jurnal pertanyaan kartu harian kepedulian"
+    },
+    "shikii": {
+      "tag": "Berhenti sejenak di ambang pintu; melangkah dengan hati-hati",
+      "desc": "Kartu ambang harian untuk tiba di tempat baru, menjadi tamu atau tuan rumah, dan memperbaiki salah langkah, dengan catatan lapangan pribadi yang bisa Anda kunci.",
+      "keys": "etiket adab budaya sopan santun tamu tuan rumah catatan kartu"
     }
   }
 }

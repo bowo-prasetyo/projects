@@ -8,7 +8,7 @@
     "path": ""
   },
   "title": "Instruments · Bowo Prasetyo",
-  "metaDescription": "Instruments by Bowo Prasetyo: open-source apps that run in your browser: science labs, private AI, file and text tools, a Bitcoin explorer and a 3D building world.",
+  "metaDescription": "Instruments by Bowo Prasetyo: open-source apps that run in your browser: science labs, private AI, file and text tools, a Bitcoin explorer, a 3D building world and quiet apps for slower moments.",
   "ogTitle": "Instruments by Bowo Prasetyo",
   "tagline": "Open-source software that runs in your browser and keeps your work yours.",
   "ogImageAlt": "Instruments by Bowo Prasetyo: software that runs in your browser and keeps your work yours.",
@@ -20,18 +20,18 @@
   "themeToLight": "Switch to light theme",
   "eyebrow": "Open-source browser apps",
   "heading": "Software that runs <em>in your browser</em> and keeps your work <em>yours</em>.",
-  "lede": "Science labs you can experiment in, AI that runs on your own machine, and everyday file and text tools. Open a link and start: nothing to install, no account to make.",
+  "lede": "Science labs you can experiment in, AI that runs on your own machine, everyday file and text tools, and quiet apps for slower moments. Open a link and start: nothing to install, no account to make.",
   "principleDeviceTitle": "Runs on your device",
   "principleDeviceText": "The computing happens in your browser. When an app goes online for something, such as a model download, a blockchain API or a shared world, it says so.",
   "principlePrivateTitle": "Private by design",
-  "principlePrivateText": "No accounts, and the tools for your files never upload them.",
+  "principlePrivateText": "No accounts. The tools for your files never upload them, and the quiet practices keep what you write on your device.",
   "principleOpenTitle": "Open source",
   "principleOpenText": "Every app is MIT or MPL-2.0 licensed. Read it, fork it, host it.",
   "statsLabel": "At a glance",
   "statApps": { "one": "app, live", "other": "apps, all live" },
   "statAreas": { "one": "area", "other": "areas, from physics to PDFs" },
   "statAccounts": { "one": "account needed", "other": "accounts needed" },
-  "statLanguages": { "one": "language in Quantica & Physica", "other": "languages in Quantica & Physica" },
+  "statLanguages": { "one": "language in seven of the apps", "other": "languages in seven of the apps" },
   "filterLabel": "Filter by area",
   "filterAll": "All",
   "searchLabel": "Search apps",
@@ -65,6 +65,11 @@
       "nav": "Explore",
       "name": "Explore and build",
       "blurb": "A Bitcoin explorer that verifies instead of trusting, and a 3D world to build in with friends."
+    },
+    "quiet": {
+      "nav": "Quiet",
+      "name": "Quiet practices",
+      "blurb": "Five sibling apps for slower moments, drawing on the Wali Songo's quiet tradition and the Japanese house. What you write stays on your device, and they work offline."
     }
   },
   "projects": {
@@ -132,6 +137,31 @@
       "tag": "Remix anything. Own your work.",
       "desc": "Build in 3D right in your browser. Snap bricks into houses, bridges and whole villages, remix what others made, then walk through it with friends.",
       "keys": "3d build game world multiplayer bricks webgl"
+    },
+    "engawa": {
+      "tag": "A quiet veranda between your inner room and the garden",
+      "desc": "A private journal with daily wisdom cards, a gentle soundscape, and a silent tea house where everyone visiting at the same hour breathes in step. Works offline.",
+      "keys": "journal diary soundscape ambient tea house breathing calm reflection"
+    },
+    "tsugite": {
+      "tag": "A quiet studio for binding everyday fragments",
+      "desc": "Gather small observations as scraps, then join them, seam by seam, into vignettes, linked verse, fables and keepsake collages. Works offline.",
+      "keys": "notebook writing journal vignette poetry renga collage creative"
+    },
+    "ishizue": {
+      "tag": "A foundation stone to set your weight on",
+      "desc": "Paced breathing and your own steady words, for the moments the world gets loud. The first breath is one tap away, even offline.",
+      "keys": "breathing breath calm grounding stress overwhelm anchor"
+    },
+    "tsumugi": {
+      "tag": "Two strands, spun into one thread",
+      "desc": "Each day, a quiet question to hold inside and a small kindness to carry out. Keep a private thread of how the two met.",
+      "keys": "kindness reflection journal question daily card care"
+    },
+    "shikii": {
+      "tag": "Pause at the threshold; step across with care",
+      "desc": "Daily threshold cards for arriving somewhere new, being a guest or a host, and putting a misstep right, with private field notes you can lock.",
+      "keys": "etiquette manners culture courtesy guest host hospitality field notes cards"
     }
   }
 }

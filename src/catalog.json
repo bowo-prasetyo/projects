@@ -24,6 +24,10 @@
     {
       "id": "explore",
       "color": "--explore"
+    },
+    {
+      "id": "quiet",
+      "color": "--quiet"
     }
   ],
   "projects": [
@@ -187,6 +191,86 @@
         "P2P",
         "MPL-2.0"
       ]
+    },
+    {
+      "id": "engawa",
+      "name": "Engawa",
+      "nativeName": {
+        "text": "縁側",
+        "lang": "ja"
+      },
+      "repo": "engawa",
+      "group": "quiet",
+      "icon": "veranda",
+      "meta": [
+        "Vue",
+        "PWA",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "tsugite",
+      "name": "Tsugite",
+      "nativeName": {
+        "text": "継手",
+        "lang": "ja"
+      },
+      "repo": "tsugite",
+      "group": "quiet",
+      "icon": "joint",
+      "meta": [
+        "Vue",
+        "PWA",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "ishizue",
+      "name": "Ishizue",
+      "nativeName": {
+        "text": "礎",
+        "lang": "ja"
+      },
+      "repo": "ishizue",
+      "group": "quiet",
+      "icon": "stone",
+      "meta": [
+        "Vue",
+        "PWA",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "tsumugi",
+      "name": "Tsumugi",
+      "nativeName": {
+        "text": "紡ぎ",
+        "lang": "ja"
+      },
+      "repo": "tsumugi",
+      "group": "quiet",
+      "icon": "reel",
+      "meta": [
+        "Vue",
+        "PWA",
+        "MPL-2.0"
+      ]
+    },
+    {
+      "id": "shikii",
+      "name": "Shikii",
+      "nativeName": {
+        "text": "敷居",
+        "lang": "ja"
+      },
+      "repo": "shikii",
+      "group": "quiet",
+      "icon": "sill",
+      "meta": [
+        "Vue",
+        "PWA",
+        "MPL-2.0"
+      ]
     }
   ],
   "icons": {
@@ -202,6 +286,11 @@
     "doc": "<path d=\"M6 3h9l4 4v14H6z\"/><path d=\"M14 3v5h5M9 12h7M9 15.5h7M9 19h4\"/><path d=\"M8.5 8.5h3\" stroke-width=\"2.4\"/>",
     "plumb": "<path d=\"M12 2v6\"/><path d=\"M12 8 7 14l5 8 5-8z\"/><path d=\"M4 2h16\"/>",
     "block": "<path d=\"M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z\"/><path d=\"m4 7.5 8 4.5 8-4.5M12 12v9\"/><path d=\"m8 5.3 8 4.5\" opacity=\".5\"/>",
-    "bricks": "<path d=\"M3 20h18M5 20V10l7-6 7 6v10\"/><path d=\"M5 14h14M10 14v6M14 10v4M9 10h10\"/>"
+    "bricks": "<path d=\"M3 20h18M5 20V10l7-6 7 6v10\"/><path d=\"M5 14h14M10 14v6M14 10v4M9 10h10\"/>",
+    "veranda": "<path d=\"M2 8.5 12 4l10 4.5\"/><path d=\"M5 7.2V17M19 7.2V17\"/><path d=\"M3 17h18M4 20.5h16\"/>",
+    "joint": "<path d=\"M9 2.5h6v19H9z\"/><path d=\"m9 8.5 3 2 3-2M9 14.5l3 2 3-2\"/>",
+    "stone": "<path d=\"M10 2.5h4v10h-4z\"/><path d=\"M5 18.5c-.4-3.4 1.6-5.7 4.5-6h5c2.9.3 4.9 2.6 4.5 6z\"/><path d=\"M2.5 21.5h19\"/>",
+    "reel": "<path d=\"M4 3.5h11M4 20.5h11M6 3.5v17M13 3.5v17\"/><path d=\"m6 8 7 2.5M6 12.5 13 15\"/><path d=\"M13 17c4 0 7-1.5 7-4.5S17 9 20 6\"/>",
+    "sill": "<path d=\"M4 17V3.5h16V17\"/><path d=\"M12 3.5V17M16 3.5V17M12 8h8M12 12.5h8\"/><path d=\"M2 17h20v3.5H2z\"/>"
   }
 }
