@@ -9,6 +9,8 @@ Tagline: *Open-source software that runs in your browser and keeps your work you
 
 An instrument is something you can trust because you can check it. Several projects are named after one (Plumb, Assay, Tenbin 天秤), and all of them show their working: Assay verifies proof of work, Kovrune checks every quote, Intact changes nothing you didn't touch, and the labs ask learners to predict before they see the evidence.
 
+The quiet practices (Engawa, Tsugite, Ishizue, Tsumugi and Shikii) are a different register. They measure nothing, and their names come from the Japanese house and its crafts rather than from instruments. They keep the same promises, though: no accounts, nothing uploaded, and what you write stays on your device.
+
 The colours come from old laboratory instruments: dark green enamel, brass fittings and paper scales.
 
 ## The mark
@@ -55,6 +57,7 @@ Each area of the site has its own colour:
 | AI on your machine | `#8a4fb0` | `#c79ae6` |
 | Private everyday tools | `#a64a26` | `#ee9a73` |
 | Explore and build | `#3d7a4a` | `#8fcf9b` |
+| Quiet practices | `#a3456c` | `#eb98b8` |
 
 Every text colour above passes WCAG AA (4.5:1) on both the paper and card backgrounds of its theme.
 
